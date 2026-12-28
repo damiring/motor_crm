@@ -1,6 +1,6 @@
 /* «Моторный сервис — CRM»: офлайн-кэш оболочки приложения.
    Обновите версию ниже (v1 → v2), чтобы телефоны подтянули новую сборку. */
-const CACHE = 'motorservice-v1';
+const CACHE = 'motorservice-v2';
 const ASSETS = [
   './',
   './index.html',
